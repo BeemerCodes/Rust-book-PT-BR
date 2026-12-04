@@ -461,3 +461,5 @@ corretamente. Não deixe de conferir a documentação para métodos muito úteis
 string por outra string.
 
 Vamos passar para algo um pouco menos complexo: os hash maps!
+
+> **Pratique no Rustlings PT-BR:** agora você já resolve o módulo [`09_strings`](https://github.com/BeemerCodes/Rustling-PT-BR/tree/main/exercises/09_strings) (`strings1.rs` a `strings4.rs`) e o [`quizzes/quiz2.rs`](https://github.com/BeemerCodes/Rustling-PT-BR/blob/main/exercises/quizzes/quiz2.rs).

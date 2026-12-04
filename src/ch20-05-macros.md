@@ -544,6 +544,8 @@ capítulo como referência para guiá-lo até as soluções.
 A seguir, colocaremos em prática tudo o que discutimos ao longo do livro e
 faremos mais um projeto!
 
+> **Pratique no Rustlings PT-BR:** você já pode praticar todo o módulo [`21_macros`](https://github.com/BeemerCodes/Rustling-PT-BR/tree/main/exercises/21_macros) (`macros1.rs` a `macros4.rs`, com dicas rápidas de `macro_rules!` no Apêndice H).
+
 [ref]: ../reference/macros-by-example.html
 [tlborm]: https://veykril.github.io/tlborm/
 [syn]: https://crates.io/crates/syn

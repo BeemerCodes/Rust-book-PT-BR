@@ -329,6 +329,8 @@ fn main() {
   - Veja todos os lints na
     [documentação oficial do Clippy][clippy-lints]<!-- ignore -->.
 
+> **Pratique no Rustlings PT-BR:** com este guia, você já resolve todo o módulo final [`23_conversions`](https://github.com/BeemerCodes/Rustling-PT-BR/tree/main/exercises/23_conversions) e conta com apoio em português para `strings3.rs`, `options3.rs`, `errors6.rs`, `18_iterators`, `cow1.rs`, `21_macros` e `22_clippy`.
+
 [data-types]: ch03-02-data-types.html
 [ownership]: ch04-01-what-is-ownership.html
 [enums]: ch06-01-defining-an-enum.html

@@ -146,3 +146,5 @@ No corpo de `shoes_in_size`, chamamos `into_iter` para criar um iterador que ass
 A *closure* captura o parâmetro `shoe_size` do ambiente e compara o valor com o tamanho de cada calçado, mantendo apenas os do tamanho desejado. Por fim, chamar `collect` reúne os valores retornados pelo iterador adaptado em um vetor que é retornado pela função.
 
 O teste mostra que, quando chamamos `shoes_in_size`, recebemos de volta apenas os calçados que têm o mesmo tamanho que o valor especificado.
+
+> **Pratique no Rustlings PT-BR:** agora você já resolve todo o módulo [`18_iterators`](https://github.com/BeemerCodes/Rustling-PT-BR/tree/main/exercises/18_iterators) (`iterators1.rs` a `iterators5.rs`, com apoio do Apêndice H para `fold`, `product` e `collect` com `Result`).

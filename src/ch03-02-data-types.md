@@ -248,6 +248,8 @@ O programa resultou em um erro em tempo de execução no momento de usar um valo
 
 Este é um exemplo dos princípios de segurança de memória do Rust em ação. Em muitas linguagens de baixo nível, esse tipo de verificação não é feita e, quando você fornece um índice incorreto, memória inválida pode ser acessada. O Rust protege você contra esse tipo de erro encerrando imediatamente em vez de permitir o acesso à memória e continuar. O Capítulo 9 discute mais sobre o tratamento de erros do Rust e como você pode escrever código legível e seguro que nem entra em pânico nem permite acesso inválido à memória.
 
+> **Pratique no Rustlings PT-BR:** com os tipos primitivos e compostos vistos aqui, você já resolve [`04_primitive_types`](https://github.com/BeemerCodes/Rustling-PT-BR/tree/main/exercises/04_primitive_types) (`primitive_types1.rs`–`3.rs`, `5.rs` e `6.rs`; o `primitive_types4.rs` usa *slices*, vistos na seção 4.3).
+
 [comparing-the-guess-to-the-secret-number]: ch02-00-guessing-game-tutorial.html#comparing-the-guess-to-the-secret-number
 [twos-complement]: https://en.wikipedia.org/wiki/Two%27s_complement
 [control-flow]: ch03-05-control-flow.html#control-flow

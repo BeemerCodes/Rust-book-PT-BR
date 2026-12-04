@@ -96,4 +96,6 @@ Os recursos de tratamento de erros do Rust são projetados para ajudá-lo a escr
 
 Agora que você viu formas úteis pelas quais a biblioteca padrão usa genéricos com os *enums* `Option` e `Result`, falaremos sobre como os genéricos funcionam e como você pode usá-los no seu código.
 
+> **Pratique no Rustlings PT-BR:** agora você já resolve o módulo [`13_error_handling`](https://github.com/BeemerCodes/Rustling-PT-BR/tree/main/exercises/13_error_handling) (`errors1.rs` a `errors6.rs`; `errors5.rs` antecipa *trait objects* e `errors6.rs` conta com apoio do Apêndice H).
+
 [encoding]: ch18-03-oo-design-patterns.html#encoding-states-and-behavior-as-types

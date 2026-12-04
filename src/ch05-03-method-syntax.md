@@ -264,6 +264,8 @@ Mas structs não são a única forma de criar tipos personalizados: vamos agora
 conhecer os enums do Rust para adicionar mais uma ferramenta à sua caixa de
 ferramentas.
 
+> **Pratique no Rustlings PT-BR:** agora você já tem toda a base para resolver o módulo [`07_structs`](https://github.com/BeemerCodes/Rustling-PT-BR/tree/main/exercises/07_structs) (`structs1.rs` a `structs3.rs`).
+
 [enums]: ch06-00-enums.html
 [trait-objects]: ch18-02-trait-objects.md
 [public]: ch07-03-paths-for-referring-to-an-item-in-the-module-tree.html#exposing-paths-with-the-pub-keyword

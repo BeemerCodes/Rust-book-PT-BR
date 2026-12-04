@@ -376,6 +376,8 @@ Cobrimos muita coisa neste capítulo! Agora que você conhece parâmetros de tip
 
 Acredite ou não, há muito mais a aprender sobre os tópicos que discutimos neste capítulo: o Capítulo 18 aborda *trait objects*, que são outra maneira de usar *traits*. Também existem cenários mais complexos envolvendo anotações de *lifetime* que você só precisará em casos muito avançados; para esses, você deve ler a [Referência do Rust (*Rust Reference*)][reference]. Mas a seguir, você aprenderá a escrever testes em Rust para ter certeza de que seu código está funcionando da forma como deveria.
 
+> **Pratique no Rustlings PT-BR:** você já pode resolver todo o módulo [`16_lifetimes`](https://github.com/BeemerCodes/Rustling-PT-BR/tree/main/exercises/16_lifetimes) (`lifetimes1.rs` a `lifetimes3.rs`).
+
 [references-and-borrowing]: ch04-02-references-and-borrowing.html#references-and-borrowing
 [string-slices-as-parameters]: ch04-03-slices.html#string-slices-as-parameters
 [reference]: ../reference/trait-bounds.html

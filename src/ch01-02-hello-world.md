@@ -152,6 +152,8 @@ Se você está mais familiarizado com uma linguagem dinâmica, como Ruby, Python
 
 Compilar apenas com `rustc` é bom para programas simples, mas à medida que seu projeto cresce, você vai querer gerenciar todas as opções e facilitar o compartilhamento do seu código. A seguir, apresentaremos a ferramenta Cargo, que vai ajudá-lo a escrever programas Rust do mundo real.
 
+> **Pratique no Rustlings PT-BR:** depois desta seção, você já pode começar pelo módulo [`00_intro`](https://github.com/BeemerCodes/Rustling-PT-BR/tree/main/exercises/00_intro) (`intro1.rs` e `intro2.rs`).
+
 [troubleshooting]: ch01-01-installation.html#troubleshooting
 [devtools]: appendix-04-useful-development-tools.html
 [ch20-macros]: ch20-05-macros.html

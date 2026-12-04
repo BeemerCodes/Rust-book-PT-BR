@@ -150,3 +150,5 @@ valores do tipo que cada função espera.
 
 Para fornecer aos seus usuários uma API bem organizada, fácil de usar e que
 exponha exatamente o que eles precisam, vamos agora abordar os módulos de Rust.
+
+> **Pratique no Rustlings PT-BR:** você já pode praticar os módulos [`08_enums`](https://github.com/BeemerCodes/Rustling-PT-BR/tree/main/exercises/08_enums) (`enums1.rs` a `enums3.rs`) e [`12_options`](https://github.com/BeemerCodes/Rustling-PT-BR/tree/main/exercises/12_options) (`options1.rs` a `options3.rs`, com apoio do Apêndice H para `ref`).

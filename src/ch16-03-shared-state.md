@@ -273,4 +273,6 @@ API da biblioteca padrão para `Mutex<T>` e `MutexGuard` oferece informações
 Vamos encerrar este capítulo falando sobre as *traits* `Send` e `Sync` e como
 podemos usá-las com tipos personalizados.
 
+> **Pratique no Rustlings PT-BR:** agora você conclui [`19_smart_pointers/arc1.rs`](https://github.com/BeemerCodes/Rustling-PT-BR/blob/main/exercises/19_smart_pointers/arc1.rs) e resolve todo o módulo [`20_threads`](https://github.com/BeemerCodes/Rustling-PT-BR/tree/main/exercises/20_threads) (`threads1.rs` a `threads3.rs`).
+
 [atomic]: ../std/sync/atomic/index.html
