@@ -230,6 +230,8 @@ Os conceitos de *ownership*, *borrowing* e *slices* garantem segurança de memó
 
 *Ownership* afeta o funcionamento de muitas outras partes do Rust, então falaremos mais sobre esses conceitos ao longo do restante do livro. Vamos avançar para o Capítulo 5 e ver como agrupar pedaços de dados juntos em uma `struct`.
 
+> **Pratique no Rustlings PT-BR:** agora você também já resolve [`04_primitive_types/primitive_types4.rs`](https://github.com/BeemerCodes/Rustling-PT-BR/blob/main/exercises/04_primitive_types/primitive_types4.rs), concluindo toda a seção [`04_primitive_types`](https://github.com/BeemerCodes/Rustling-PT-BR/tree/main/exercises/04_primitive_types).
+
 [ch13]: ch13-02-iterators.html
 [ch6]: ch06-02-match.html#patterns-that-bind-to-values
 [strings]: ch08-02-strings.html#storing-utf-8-encoded-text-with-strings

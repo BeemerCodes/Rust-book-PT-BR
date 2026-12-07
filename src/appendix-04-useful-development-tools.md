@@ -168,6 +168,8 @@ Visite a [página inicial][rust-analyzer]<!-- ignore --> do projeto
 suporte ao servidor de linguagem em sua IDE específica. Sua IDE ganhará recursos
 como preenchimento automático, ir para a definição e erros embutidos.
 
+> **Pratique no Rustlings PT-BR:** você já pode resolver o módulo [`22_clippy`](https://github.com/BeemerCodes/Rustling-PT-BR/tree/main/exercises/22_clippy) (`clippy1.rs` a `clippy3.rs`, com apoio do Apêndice H).
+
 [rustfmt]: https://github.com/rust-lang/rustfmt
 [editions]: appendix-05-editions.html
 [clippy]: https://github.com/rust-lang/rust-clippy

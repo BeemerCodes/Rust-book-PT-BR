@@ -248,5 +248,7 @@ As *blanket implementations* aparecem na documentação da *trait* na seção �
 
 *Traits* e *trait bounds* nos permitem escrever código que usa parâmetros de tipos genéricos para reduzir a duplicação, mas também especificam para o compilador que queremos que o tipo genérico tenha um comportamento específico. O compilador pode então usar as informações de *trait bound* para verificar se todos os tipos concretos usados com nosso código fornecem o comportamento correto. Em linguagens tipadas dinamicamente, teríamos um erro em tempo de execução se chamássemos um método em um tipo que não definiu o método. Mas Rust move esses erros para o tempo de compilação, para que sejamos forçados a corrigir os problemas antes mesmo que o nosso código possa ser executado. Além disso, não precisamos escrever código que verifique o comportamento em tempo de execução, porque já verificamos em tempo de compilação. Fazer isso melhora o desempenho sem ter que abrir mão da flexibilidade dos *generics*.
 
+> **Pratique no Rustlings PT-BR:** agora você já resolve todo o módulo [`15_traits`](https://github.com/BeemerCodes/Rustling-PT-BR/tree/main/exercises/15_traits) (`traits1.rs` a `traits5.rs`) e o [`quizzes/quiz3.rs`](https://github.com/BeemerCodes/Rustling-PT-BR/blob/main/exercises/quizzes/quiz3.rs).
+
 [trait-objects]: ch18-02-trait-objects.html#using-trait-objects-to-abstract-over-shared-behavior
 [methods]: ch05-03-method-syntax.html#method-syntax

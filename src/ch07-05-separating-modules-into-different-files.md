@@ -136,4 +136,6 @@ definições públicas adicionando a palavra-chave `pub`.
 No próximo capítulo, veremos algumas estruturas de dados de coleções na
 biblioteca padrão que você pode usar no seu código bem organizado.
 
+> **Pratique no Rustlings PT-BR:** agora você já resolve todo o módulo [`10_modules`](https://github.com/BeemerCodes/Rustling-PT-BR/tree/main/exercises/10_modules) (`modules1.rs` a `modules3.rs`).
+
 [paths]: ch07-03-paths-for-referring-to-an-item-in-the-module-tree.html

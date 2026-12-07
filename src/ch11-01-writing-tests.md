@@ -357,6 +357,8 @@ Você não pode usar a anotação `#[should_panic]` em testes que usam `Result<T
 
 Agora que você conhece várias maneiras de escrever testes, vamos ver o que está acontecendo quando executamos nossos testes e explorar as diferentes opções que podemos usar com `cargo test`.
 
+> **Pratique no Rustlings PT-BR:** você já tem tudo para resolver o módulo [`17_tests`](https://github.com/BeemerCodes/Rustling-PT-BR/tree/main/exercises/17_tests) (`tests1.rs` a `tests3.rs`).
+
 [concatenating]: ch08-02-strings.html#concatenating-with--or-format
 [bench]: ../unstable-book/library-features/test.html
 [ignoring]: ch11-02-running-tests.html#ignoring-tests-unless-specifically-requested

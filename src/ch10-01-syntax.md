@@ -207,3 +207,5 @@ fn main() {
 </Listing>
 
 O `Option<T>` genérico é substituído pelas definições específicas criadas pelo compilador. Como Rust compila código genérico em código que especifica o tipo em cada instância, não pagamos nenhum custo em tempo de execução por usar *generics*. Quando o código é executado, ele se comporta exatamente como se tivéssemos duplicado cada definição manualmente. O processo de monomorfização torna os *generics* de Rust extremamente eficientes em tempo de execução.
+
+> **Pratique no Rustlings PT-BR:** você já pode praticar o módulo [`14_generics`](https://github.com/BeemerCodes/Rustling-PT-BR/tree/main/exercises/14_generics) (`generics1.rs` e `generics2.rs`).

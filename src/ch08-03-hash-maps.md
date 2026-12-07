@@ -267,6 +267,8 @@ e hash maps possuem e que serão muito úteis para esses exercícios!
 Estamos avançando para programas mais complexos nos quais operações podem falhar, portanto este é
 um momento perfeito para discutir tratamento de erros. Faremos isso a seguir!
 
+> **Pratique no Rustlings PT-BR:** você já pode praticar todo o módulo [`11_hashmaps`](https://github.com/BeemerCodes/Rustling-PT-BR/tree/main/exercises/11_hashmaps) (`hashmaps1.rs` a `hashmaps3.rs`).
+
 [validating-references-with-lifetimes]: ch10-03-lifetime-syntax.html#validating-references-with-lifetimes
 [access]: #accessing-values-in-a-hash-map
 [traits]: ch10-02-traits.html

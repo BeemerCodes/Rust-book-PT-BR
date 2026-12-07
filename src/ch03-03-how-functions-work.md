@@ -169,3 +169,5 @@ Compilar este código produzirá um erro, como segue:
 ```
 
 A mensagem de erro principal, `mismatched types`, revela o problema central deste código. A definição da função `plus_one` diz que ela retornará um `i32`, mas instruções não resultam em um valor, o que é expresso por `()`, o tipo *unit*. Portanto, nada é retornado, o que contradiz a definição da função e resulta em um erro. Nesta saída, o Rust fornece uma mensagem para ajudar a corrigir esse problema: ele sugere remover o ponto e vírgula, o que resolveria o erro.
+
+> **Pratique no Rustlings PT-BR:** você já pode resolver todo o módulo [`02_functions`](https://github.com/BeemerCodes/Rustling-PT-BR/tree/main/exercises/02_functions) (`functions1.rs` a `functions5.rs`).

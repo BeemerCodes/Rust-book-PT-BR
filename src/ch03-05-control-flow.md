@@ -275,5 +275,7 @@ Você conseguiu! Este foi um capítulo considerável: você aprendeu sobre vari�
 
 Quando estiver pronto para avançar, falaremos sobre um conceito no Rust que _não_ existe comumente em outras linguagens de programação: *ownership*.
 
+> **Pratique no Rustlings PT-BR:** agora você já consegue resolver o módulo [`03_if`](https://github.com/BeemerCodes/Rustling-PT-BR/tree/main/exercises/03_if) e o primeiro desafio em [`quizzes/quiz1.rs`](https://github.com/BeemerCodes/Rustling-PT-BR/blob/main/exercises/quizzes/quiz1.rs).
+
 [comparing-the-guess-to-the-secret-number]: ch02-00-guessing-game-tutorial.html#comparing-the-guess-to-the-secret-number
 [quitting-after-a-correct-guess]: ch02-00-guessing-game-tutorial.html#quitting-after-a-correct-guess

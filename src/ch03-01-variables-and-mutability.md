@@ -108,6 +108,8 @@ O erro diz que não temos permissão para alterar o tipo de uma variável:
 
 Agora que exploramos como as variáveis funcionam, vamos ver mais tipos de dados que elas podem ter.
 
+> **Pratique no Rustlings PT-BR:** agora você já tem o necessário para resolver todo o módulo [`01_variables`](https://github.com/BeemerCodes/Rustling-PT-BR/tree/main/exercises/01_variables) (`variables1.rs` a `variables6.rs`).
+
 [comparing-the-guess-to-the-secret-number]: ch02-00-guessing-game-tutorial.html#comparing-the-guess-to-the-secret-number
 [data-types]: ch03-02-data-types.html#data-types
 [storing-values-with-variables]: ch02-00-guessing-game-tutorial.html#storing-values-with-variables

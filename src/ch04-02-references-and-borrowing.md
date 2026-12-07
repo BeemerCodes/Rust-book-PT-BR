@@ -187,3 +187,5 @@ Vamos recapitular o que discutimos sobre referências:
 - Referências devem ser sempre válidas.
 
 A seguir, veremos um tipo diferente de referência: *slices*.
+
+> **Pratique no Rustlings PT-BR:** com referências e *borrowing*, você já conclui todo o módulo [`06_move_semantics`](https://github.com/BeemerCodes/Rustling-PT-BR/tree/main/exercises/06_move_semantics) (`move_semantics4.rs` e `move_semantics5.rs`).

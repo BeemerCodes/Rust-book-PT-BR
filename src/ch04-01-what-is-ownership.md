@@ -291,6 +291,8 @@ O Rust nos permite retornar múltiplos valores usando uma tupla, como mostrado n
 
 Mas isso é cerimônia demais e muito trabalho para um conceito que deveria ser comum. Felizmente para nós, o Rust tem um recurso para usar um valor sem transferir *ownership*: referências.
 
+> **Pratique no Rustlings PT-BR:** você já pode praticar os primeiros exercícios de [`06_move_semantics`](https://github.com/BeemerCodes/Rustling-PT-BR/tree/main/exercises/06_move_semantics) (`move_semantics1.rs` a `move_semantics3.rs`).
+
 [data-types]: ch03-02-data-types.html#data-types
 [ch8]: ch08-02-strings.html
 [traits]: ch10-02-traits.html
