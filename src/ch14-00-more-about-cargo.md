@@ -12,4 +12,4 @@ seus outros recursos mais avançados para mostrar como fazer o seguinte:
 - Estender o Cargo usando comandos personalizados.
 
 O Cargo pode fazer ainda mais do que as funcionalidades que abordamos neste capítulo; portanto, para
-uma explicação completa de todos os seus recursos, consulte [sua documentação](https://doc.rust-lang.org/cargo/).
+uma explicação completa de todos os seus recursos, consulte [o Livro do Cargo](cargo/index.html)<!-- ignore -->.

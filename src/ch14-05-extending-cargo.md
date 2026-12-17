@@ -8,6 +8,8 @@ personalizados como esse também são listados quando você executa `cargo --lis
 usar `cargo install` para instalar extensões e depois executá-las exatamente como as
 ferramentas nativas do Cargo é um benefício super conveniente do design do Cargo!
 
+> **Para se aprofundar no Cargo:** veja detalhes sobre integração com editores, subcomandos de terceiros e saída JSON em [Ferramentas Externas](cargo/reference/external-tools.html)<!-- ignore -->.
+
 <a id="summary"></a>
 ## Resumo
 

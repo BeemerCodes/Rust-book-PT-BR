@@ -73,4 +73,4 @@ o Cargo usará os padrões do perfil `dev` mais a nossa personalização de
 otimizações do que o padrão, mas não tantas quanto em uma compilação de lançamento.
 
 Para a lista completa de opções de configuração e padrões para cada perfil, consulte
-[a documentação do Cargo](https://doc.rust-lang.org/cargo/reference/profiles.html).
+[a documentação de perfis do Cargo](cargo/reference/profiles.html)<!-- ignore -->.

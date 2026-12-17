@@ -634,8 +634,8 @@ Este projeto foi uma forma prática de apresentar a você muitos novos conceitos
 [randcrate]: https://crates.io/crates/rand
 [semver]: http://semver.org
 [cratesio]: https://crates.io/
-[doccargo]: https://doc.rust-lang.org/cargo/
-[doccratesio]: https://doc.rust-lang.org/cargo/reference/publishing.html
+[doccargo]: cargo/index.html
+[doccratesio]: cargo/reference/publishing.html
 [match]: ch06-02-match.html
 [shadowing]: ch03-01-variables-and-mutability.html#shadowing
 [parse]: ../std/primitive.str.html#method.parse

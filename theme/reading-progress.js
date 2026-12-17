@@ -237,6 +237,16 @@
     return false;
   }
 
+  /** @param {string} key */
+  function isCargoPage(key) {
+    return typeof key === "string" && key.startsWith("cargo/");
+  }
+
+  /** @param {boolean} inCargo */
+  function partLabel(inCargo) {
+    return inCargo ? "Livro do Cargo" : "Livro Rust";
+  }
+
   /**
    * @param {ReturnType<typeof getTocChapters>} chapters
    * @param {Record<string, number>} chapterProgressMap
@@ -258,7 +268,10 @@
 
   function init() {
     const chapters = getTocChapters();
+    const bookChapters = chapters.filter((c) => !isCargoPage(c.key));
+    const cargoChapters = chapters.filter((c) => isCargoPage(c.key));
     const currentKey = normalizePageKey(window.location.href);
+    const inCargo = isCargoPage(currentKey);
     const currentChapter = chapters.find((c) => c.key === currentKey);
     const currentTitle = currentChapter
       ? currentChapter.title
@@ -362,7 +375,10 @@
     }
 
     function renderUI() {
-      const stats = computeTotalStats(chapters, state.chapters);
+      const bookStats = computeTotalStats(bookChapters, state.chapters);
+      const cargoStats = computeTotalStats(cargoChapters, state.chapters);
+      const activeStats = inCargo ? cargoStats : bookStats;
+      const otherStats = inCargo ? bookStats : cargoStats;
 
       if (pageProgressFill) {
         pageProgressFill.style.width = `${Math.round(getCurrentPageScrollProgress() * 100)}%`;
@@ -370,7 +386,8 @@
 
       if (toggleBtn) {
         const label = toggleBtn.querySelector(".rustbook-progress-pct-label");
-        if (label) label.textContent = `${stats.percent}%`;
+        if (label) label.textContent = `${activeStats.percent}%`;
+        toggleBtn.title = `Progresso de leitura (${partLabel(inCargo)}: ${activeStats.percent}%) e marcador`;
       }
 
       // Update sidebar checkmarks
@@ -387,22 +404,29 @@
 
         const top = document.createElement("div");
         top.className = "rustbook-sidebar-progress-top";
-        top.innerHTML = `<span>Progresso total</span><span class="rustbook-sidebar-progress-pct">${stats.percent}%</span>`;
+        top.innerHTML = `<span>Progresso • ${partLabel(inCargo)}</span><span class="rustbook-sidebar-progress-pct">${activeStats.percent}%</span>`;
 
         const track = document.createElement("div");
         track.className = "rustbook-bar-track";
         const fill = document.createElement("div");
         fill.className = "rustbook-bar-fill";
-        fill.style.width = `${stats.percent}%`;
+        fill.style.width = `${activeStats.percent}%`;
         track.appendChild(fill);
 
         const sub = document.createElement("div");
         sub.className = "rustbook-sidebar-progress-sub";
-        sub.textContent = `${stats.completed} de ${stats.total} seções concluídas`;
+        sub.textContent = `${activeStats.completed} de ${activeStats.total} seções concluídas`;
 
         sidebarWidget.appendChild(top);
         sidebarWidget.appendChild(track);
         sidebarWidget.appendChild(sub);
+
+        if (otherStats.total > 0) {
+          const other = document.createElement("div");
+          other.className = "rustbook-sidebar-progress-other";
+          other.textContent = `${partLabel(!inCargo)}: ${otherStats.percent}% (${otherStats.completed}/${otherStats.total})`;
+          sidebarWidget.appendChild(other);
+        }
 
         if (lp && lp.page) {
           const link = document.createElement("a");
@@ -424,22 +448,38 @@
 
         const header = document.createElement("div");
         header.className = "rustbook-popover-header";
-        header.innerHTML = `<span class="rustbook-popover-title">Progresso de Leitura</span><span class="rustbook-popover-percent">${stats.percent}%</span>`;
-
-        const track = document.createElement("div");
-        track.className = "rustbook-bar-track";
-        const fill = document.createElement("div");
-        fill.className = "rustbook-bar-fill";
-        fill.style.width = `${stats.percent}%`;
-        track.appendChild(fill);
-
-        const meta = document.createElement("div");
-        meta.className = "rustbook-popover-meta";
-        meta.textContent = `${stats.completed} de ${stats.total} seções concluídas`;
-
+        header.innerHTML = `<span class="rustbook-popover-title">Progresso de Leitura</span>`;
         popover.appendChild(header);
-        popover.appendChild(track);
-        popover.appendChild(meta);
+
+        const parts = [
+          { label: "Livro Rust", stats: bookStats, active: !inCargo },
+          ...(cargoStats.total > 0 ? [{ label: "Livro do Cargo", stats: cargoStats, active: inCargo }] : []),
+        ];
+
+        for (const part of parts) {
+          const partBox = document.createElement("div");
+          partBox.className = `rustbook-popover-part${part.active ? " is-active" : ""}`;
+
+          const partHeader = document.createElement("div");
+          partHeader.className = "rustbook-popover-part-header";
+          partHeader.innerHTML = `<span class="rustbook-popover-part-name">${part.label}</span><span class="rustbook-popover-percent">${part.stats.percent}%</span>`;
+
+          const track = document.createElement("div");
+          track.className = "rustbook-bar-track";
+          const fill = document.createElement("div");
+          fill.className = "rustbook-bar-fill";
+          fill.style.width = `${part.stats.percent}%`;
+          track.appendChild(fill);
+
+          const meta = document.createElement("div");
+          meta.className = "rustbook-popover-meta";
+          meta.textContent = `${part.stats.completed} de ${part.stats.total} seções concluídas`;
+
+          partBox.appendChild(partHeader);
+          partBox.appendChild(track);
+          partBox.appendChild(meta);
+          popover.appendChild(partBox);
+        }
 
         if (lp && lp.page) {
           const savedBox = document.createElement("div");
@@ -549,7 +589,10 @@
 
       const main = document.querySelector("#mdbook-content main");
       if (main && !bannerDismissed) {
-        const stats = computeTotalStats(chapters, state.chapters);
+        const lpInCargo = isCargoPage(lp.page);
+        const lpStats = lpInCargo
+          ? computeTotalStats(cargoChapters, state.chapters)
+          : computeTotalStats(bookChapters, state.chapters);
         const banner = document.createElement("div");
         banner.id = "rustbook-resume-banner";
 
@@ -557,7 +600,7 @@
         info.className = "rustbook-banner-info";
         const label = document.createElement("div");
         label.className = "rustbook-banner-label";
-        label.textContent = `Continuar leitura • ${stats.percent}% do livro`;
+        label.textContent = `Continuar leitura • ${lpStats.percent}% do ${partLabel(lpInCargo)}`;
         const title = document.createElement("div");
         title.className = "rustbook-banner-title";
         title.textContent = lp.title || lp.page;

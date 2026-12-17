@@ -133,7 +133,35 @@
 .rustbook-popover-meta {
   font-size: 1.2rem;
   opacity: 0.78;
+  margin-bottom: 0;
+}
+
+.rustbook-popover-part {
+  padding: 8px 10px;
+  border-radius: 5px;
+  border: 1px solid transparent;
+  margin-bottom: 8px;
+  background: var(--quote-bg, rgba(128, 128, 128, 0.05));
+}
+
+.rustbook-popover-part.is-active {
+  border-color: var(--sidebar-active, var(--links));
+}
+
+.rustbook-popover-part:last-of-type {
   margin-bottom: 12px;
+}
+
+.rustbook-popover-part-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 6px;
+}
+
+.rustbook-popover-part-name {
+  font-weight: 600;
+  font-size: 1.25rem;
 }
 
 .rustbook-popover-saved {
@@ -239,6 +267,12 @@
 .rustbook-sidebar-progress-sub {
   font-size: 1.15rem;
   opacity: 0.75;
+  margin-top: 4px;
+}
+
+.rustbook-sidebar-progress-other {
+  font-size: 1.1rem;
+  opacity: 0.68;
   margin-top: 4px;
 }
 

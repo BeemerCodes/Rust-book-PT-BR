@@ -78,6 +78,8 @@ No **Capítulo 21**, concluiremos um projeto em que implementaremos um servidor 
 
 Por fim, alguns apêndices contêm informações úteis sobre a linguagem em um formato mais de referência. O **Apêndice A** cobre as palavras-chave do Rust, o **Apêndice B** cobre os operadores e símbolos do Rust, o **Apêndice C** cobre os *traits* deriváveis fornecidos pela biblioteca padrão, o **Apêndice D** cobre algumas ferramentas de desenvolvimento úteis e o **Apêndice E** explica as edições do Rust. No **Apêndice F**, você pode encontrar traduções do livro, e no **Apêndice G** cobriremos como o Rust é feito e o que é o Rust nightly.
 
+> **Para se aprofundar no Cargo:** esta edição em português também inclui, após os apêndices, uma parte separada dedicada ao [Livro do Cargo](cargo/index.html)<!-- ignore --> com guias, referências técnicas e todos os comandos do `cargo`.
+
 Não há maneira errada de ler este livro: se você quiser pular adiante, vá em frente! Talvez você precise voltar a capítulos anteriores se tiver alguma confusão. Mas faça o que funcionar para você.
 
 <span id="ferris"></span>

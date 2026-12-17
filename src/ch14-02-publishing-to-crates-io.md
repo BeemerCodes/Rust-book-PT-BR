@@ -383,7 +383,7 @@ license = "MIT OR Apache-2.0"
 [dependencies]
 ```
 
-[A documentação do Cargo](https://doc.rust-lang.org/cargo/) descreve outros
+[A documentação do Cargo](cargo/reference/manifest.html)<!-- ignore --> descreve outros
 metadados que você pode especificar para garantir que outras pessoas possam descobrir e usar seu *crate*
 com mais facilidade.
 
@@ -486,6 +486,8 @@ $ cargo yank --vers 1.0.1 --undo
 
 Um *yank* _não_ exclui nenhum código. Ele não pode, por exemplo, excluir segredos
 enviados acidentalmente. Se isso acontecer, você deve redefinir esses segredos imediatamente.
+
+> **Para se aprofundar no Cargo:** para mais detalhes sobre publicação, tokens e versionamento, consulte [Publicando no crates.io](cargo/reference/publishing.html)<!-- ignore --> e [Compatibilidade SemVer](cargo/reference/semver.html)<!-- ignore -->.
 
 [spdx]: https://spdx.org/licenses/
 [semver]: https://semver.org/

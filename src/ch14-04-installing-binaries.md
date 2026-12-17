@@ -47,3 +47,5 @@ A penúltima linha da saída mostra a localização e o nome do
 binário instalado, que no caso do `ripgrep` é `rg`. Desde que o
 diretório de instalação esteja no seu `$PATH`, como mencionado anteriormente, você pode
 então executar `rg --help` e começar a usar uma ferramenta mais rápida e mais Rustácea para pesquisar arquivos!
+
+> **Para se aprofundar no Cargo:** confira todas as opções do comando em [`cargo install`](cargo/commands/cargo-install.html)<!-- ignore --> e como o diretório `.cargo` funciona em [Cargo Home](cargo/guide/cargo-home.html)<!-- ignore -->.

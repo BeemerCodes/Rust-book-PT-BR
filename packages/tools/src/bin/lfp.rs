@@ -100,6 +100,7 @@ where
 
 fn is_file_of_interest(path: &path::Path) -> bool {
     path.extension().map_or(false, |ext| ext == "md")
+        && !path.components().any(|c| c.as_os_str() == "cargo")
 }
 
 fn is_line_of_interest(line: &str) -> bool {
@@ -247,5 +248,12 @@ mod tests {
         let sample_line = "Compiling guessing_game v0.1.0 (file:///home/you/projects/guessing_game)";
 
         assert!(super::is_line_of_interest(sample_line));
+    }
+
+    #[test]
+    fn is_file_of_interest_returns_false_for_cargo_book_files() {
+        let cargo_fn = "src/cargo/reference/pkgid-spec.md";
+
+        assert!(!super::is_file_of_interest(path::Path::new(cargo_fn)));
     }
 }

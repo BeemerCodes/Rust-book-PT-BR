@@ -152,7 +152,9 @@ $ cd someproject
 $ cargo build
 ```
 
-Para mais informações sobre o Cargo, confira [sua documentação][cargo].
+Para mais informações sobre o Cargo, confira [sua documentação][cargo]<!-- ignore -->.
+
+> **Para se aprofundar no Cargo:** quando quiser entender melhor o papel de cada arquivo, veja [Cargo.toml vs Cargo.lock](cargo/guide/cargo-toml-vs-cargo-lock.html)<!-- ignore --> e [Layout de Package](cargo/guide/project-layout.html)<!-- ignore --> no Livro do Cargo.
 
 <a id="summary"></a>
 ## Resumo
@@ -170,4 +172,4 @@ Este é um ótimo momento para construir um programa mais substancial para se ac
 [installation]: ch01-01-installation.html#installation
 [toml]: https://toml.io
 [appendix-e]: appendix-05-editions.html
-[cargo]: https://doc.rust-lang.org/cargo/
+[cargo]: cargo/index.html

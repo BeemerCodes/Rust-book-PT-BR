@@ -75,6 +75,8 @@ biblioteca, ambos com o mesmo nome do *package*. Um *package* pode ter vários
 *crates* binários colocando arquivos no diretório _src/bin_: cada arquivo será
 um *crate* binário separado.
 
+> **Para se aprofundar no Cargo:** consulte [Layout de Package](cargo/guide/project-layout.html)<!-- ignore --> e [Alvos do Cargo](cargo/reference/cargo-targets.html)<!-- ignore --> para detalhes sobre como o Cargo descobre e configura binários, bibliotecas, exemplos e testes.
+
 [basics]: ch01-02-hello-world.html#rust-program-basics
 [modules]: ch07-02-defining-modules-to-control-scope-and-privacy.html
 [rand]: ch02-00-guessing-game-tutorial.html#generating-a-random-number

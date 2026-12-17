@@ -1,6 +1,6 @@
 # A Linguagem de Programação Rust (PT-BR)
 
-Tradução completa para Português Brasileiro do livro oficial [*The Rust Programming Language*](https://github.com/rust-lang/book) (Rust Edição 2024), incluindo todos os capítulos, apêndices e comentários dos exemplos de código em `listings/`.
+Tradução completa para Português Brasileiro do livro oficial [*The Rust Programming Language*](https://github.com/rust-lang/book) (Rust Edição 2024), incluindo todos os capítulos, apêndices, comentários dos exemplos de código em `listings/` e uma parte dedicada com a tradução integral do [*The Cargo Book*](https://doc.rust-lang.org/cargo/) (sem o histórico de *changelog*) em `src/cargo/`.
 
 ## Ler online
 

@@ -394,3 +394,5 @@ ao *crate* `add_one`!
 componentes menores e mais fáceis de entender do que um único bloco grande de código.
 Além disso, manter os *crates* em um *workspace* pode facilitar a coordenação entre
 *crates* caso eles sejam alterados com frequência ao mesmo tempo.
+
+> **Para se aprofundar no Cargo:** veja todas as chaves e regras de herança de dependências na referência de [Workspaces](cargo/reference/workspaces.html)<!-- ignore -->.

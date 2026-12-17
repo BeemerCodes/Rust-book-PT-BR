@@ -158,6 +158,8 @@ Se nosso projeto for uma *crate* binária que contém apenas um arquivo _src/mai
 
 Essa é uma das razões pelas quais projetos Rust que fornecem um binário têm um arquivo _src/main.rs_ direto e simples que chama a lógica que reside no arquivo _src/lib.rs_. Usando essa estrutura, os testes de integração _podem_ testar a *crate* de biblioteca com `use` para disponibilizar a funcionalidade importante. Se a funcionalidade importante funcionar, a pequena quantidade de código no arquivo _src/main.rs_ funcionará também, e essa pequena quantidade de código não precisa ser testada.
 
+> **Para se aprofundar no Cargo:** veja também o guia de [Testes](cargo/guide/tests.html)<!-- ignore --> e a referência completa do comando [`cargo test`](cargo/commands/cargo-test.html)<!-- ignore --> no Livro do Cargo.
+
 <a id="summary"></a>
 
 ## Resumo
