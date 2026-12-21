@@ -239,4 +239,4 @@ O erro aponta para a linha no corpo da *closure* que move `value` para fora do a
 
 Os *traits* `Fn` são importantes ao definir ou usar funções ou tipos que fazem uso de *closures*. Na próxima seção, vamos falar sobre iteradores. Muitos métodos de iteradores recebem *closures* como argumentos, então mantenha esses detalhes em mente enquanto continuamos!
 
-[unwrap-or-else]: ../std/option/enum.Option.html#method.unwrap_or_else
+[unwrap-or-else]: https://doc.rust-lang.org/std/option/enum.Option.html#method.unwrap_or_else

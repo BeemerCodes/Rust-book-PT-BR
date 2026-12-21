@@ -106,4 +106,4 @@ mais um conceito para se ter medo: vá em frente e torne seus programas
 concorrentes, sem medo!
 
 [shared-access]: ch16-03-shared-state.html#shared-access-to-mutext
-[nomicon]: ../nomicon/index.html
+[nomicon]: https://doc.rust-lang.org/nomicon/index.html

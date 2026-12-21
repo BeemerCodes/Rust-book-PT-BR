@@ -360,7 +360,7 @@ Agora que você conhece várias maneiras de escrever testes, vamos ver o que est
 > **Pratique no Rustlings PT-BR:** você já tem tudo para resolver o módulo [`17_tests`](https://github.com/BeemerCodes/Rustling-PT-BR/tree/main/exercises/17_tests) (`tests1.rs` a `tests3.rs`).
 
 [concatenating]: ch08-02-strings.html#concatenating-with--or-format
-[bench]: ../unstable-book/library-features/test.html
+[bench]: https://doc.rust-lang.org/unstable-book/library-features/test.html
 [ignoring]: ch11-02-running-tests.html#ignoring-tests-unless-specifically-requested
 [subset]: ch11-02-running-tests.html#running-a-subset-of-tests-by-name
 [controlling-how-tests-are-run]: ch11-02-running-tests.html#controlling-how-tests-are-run

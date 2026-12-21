@@ -331,4 +331,4 @@ informações úteis.
 A seguir, falaremos sobre concorrência em Rust. Você até aprenderá sobre alguns
 novos *smart pointers*.
 
-[nomicon]: ../nomicon/index.html
+[nomicon]: https://doc.rust-lang.org/nomicon/index.html

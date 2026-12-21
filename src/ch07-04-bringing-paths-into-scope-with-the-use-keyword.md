@@ -318,7 +318,7 @@ O operador glob é frequentemente usado ao escrever testes para trazer tudo o qu
 está sendo testado para o módulo `tests`; falaremos sobre isso em [“Como
 Escrever Testes”][writing-tests]<!-- ignore --> no Capítulo 11. O operador glob
 também é usado às vezes como parte do padrão *prelude*: consulte [a documentação
-da biblioteca padrão](../std/prelude/index.html#other-preludes)<!-- ignore -->
+da biblioteca padrão](https://doc.rust-lang.org/std/prelude/index.html#other-preludes)<!-- ignore -->
 para mais informações sobre esse padrão.
 
 [ch14-pub-use]: ch14-02-publishing-to-crates-io.html#exporting-a-convenient-public-api

@@ -268,6 +268,6 @@ Vamos avançar para o próximo tipo de coleção: `String`!
 > **Pratique no Rustlings PT-BR:** você já pode resolver o módulo [`05_vecs`](https://github.com/BeemerCodes/Rustling-PT-BR/tree/main/exercises/05_vecs) (`vecs1.rs`, e `vecs2.rs` com uma prévia de iteradores da seção 13.2).
 
 [data-types]: ch03-02-data-types.html#data-types
-[nomicon]: ../nomicon/vec/vec.html
-[vec-api]: ../std/vec/struct.Vec.html
+[nomicon]: https://doc.rust-lang.org/nomicon/vec/vec.html
+[vec-api]: https://doc.rust-lang.org/std/vec/struct.Vec.html
 [deref]: ch15-02-deref.html#following-the-pointer-to-the-value-with-the-dereference-operator
