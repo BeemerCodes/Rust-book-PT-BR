@@ -269,5 +269,5 @@ Vamos avançar para o próximo tipo de coleção: `String`!
 
 [data-types]: ch03-02-data-types.html#data-types
 [nomicon]: https://doc.rust-lang.org/nomicon/vec/vec.html
-[vec-api]: appendix-09-std-guide.html#vec
+[vec-api]: std/vec.html
 [deref]: ch15-02-deref.html#following-the-pointer-to-the-value-with-the-dereference-operator

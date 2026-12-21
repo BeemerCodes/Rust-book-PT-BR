@@ -68,7 +68,7 @@ funcionalidades descritas.
 - **`while`**: Executa um laço condicionalmente com base no resultado de uma
   expressão.
 
-[union]: https://doc.rust-lang.org/reference/items/unions.html
+[union]: std/language-reference.html#unions-e-abi
 
 <a id="keywords-reserved-for-future-use"></a>
 ### Palavras-chave Reservadas para Uso Futuro

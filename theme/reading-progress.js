@@ -237,14 +237,24 @@
     return false;
   }
 
+  const PARTS = [
+    { id: "book", label: "Livro Rust", ofLabel: "do Livro Rust" },
+    { id: "cargo", label: "Livro do Cargo", ofLabel: "do Livro do Cargo" },
+    { id: "std", label: "Biblioteca Padrão", ofLabel: "da Biblioteca Padrão" },
+  ];
+
   /** @param {string} key */
-  function isCargoPage(key) {
-    return typeof key === "string" && key.startsWith("cargo/");
+  function getPartId(key) {
+    if (typeof key === "string") {
+      if (key.startsWith("std/")) return "std";
+      if (key.startsWith("cargo/")) return "cargo";
+    }
+    return "book";
   }
 
-  /** @param {boolean} inCargo */
-  function partLabel(inCargo) {
-    return inCargo ? "Livro do Cargo" : "Livro Rust";
+  /** @param {string} partId */
+  function getPartMeta(partId) {
+    return PARTS.find((p) => p.id === partId) || PARTS[0];
   }
 
   /**
@@ -268,10 +278,14 @@
 
   function init() {
     const chapters = getTocChapters();
-    const bookChapters = chapters.filter((c) => !isCargoPage(c.key));
-    const cargoChapters = chapters.filter((c) => isCargoPage(c.key));
+    /** @type {Record<string, ReturnType<typeof getTocChapters>>} */
+    const chaptersByPart = { book: [], cargo: [], std: [] };
+    for (const ch of chapters) {
+      chaptersByPart[getPartId(ch.key)].push(ch);
+    }
     const currentKey = normalizePageKey(window.location.href);
-    const inCargo = isCargoPage(currentKey);
+    const currentPartId = getPartId(currentKey);
+    const currentPartMeta = getPartMeta(currentPartId);
     const currentChapter = chapters.find((c) => c.key === currentKey);
     const currentTitle = currentChapter
       ? currentChapter.title
@@ -375,10 +389,12 @@
     }
 
     function renderUI() {
-      const bookStats = computeTotalStats(bookChapters, state.chapters);
-      const cargoStats = computeTotalStats(cargoChapters, state.chapters);
-      const activeStats = inCargo ? cargoStats : bookStats;
-      const otherStats = inCargo ? bookStats : cargoStats;
+      const statsByPart = {
+        book: computeTotalStats(chaptersByPart.book, state.chapters),
+        cargo: computeTotalStats(chaptersByPart.cargo, state.chapters),
+        std: computeTotalStats(chaptersByPart.std, state.chapters),
+      };
+      const activeStats = statsByPart[currentPartId];
 
       if (pageProgressFill) {
         pageProgressFill.style.width = `${Math.round(getCurrentPageScrollProgress() * 100)}%`;
@@ -387,7 +403,7 @@
       if (toggleBtn) {
         const label = toggleBtn.querySelector(".rustbook-progress-pct-label");
         if (label) label.textContent = `${activeStats.percent}%`;
-        toggleBtn.title = `Progresso de leitura (${partLabel(inCargo)}: ${activeStats.percent}%) e marcador`;
+        toggleBtn.title = `Progresso de leitura (${currentPartMeta.label}: ${activeStats.percent}%) e marcador`;
       }
 
       // Update sidebar checkmarks
@@ -404,7 +420,7 @@
 
         const top = document.createElement("div");
         top.className = "rustbook-sidebar-progress-top";
-        top.innerHTML = `<span>Progresso • ${partLabel(inCargo)}</span><span class="rustbook-sidebar-progress-pct">${activeStats.percent}%</span>`;
+        top.innerHTML = `<span>Progresso • ${currentPartMeta.label}</span><span class="rustbook-sidebar-progress-pct">${activeStats.percent}%</span>`;
 
         const track = document.createElement("div");
         track.className = "rustbook-bar-track";
@@ -421,11 +437,15 @@
         sidebarWidget.appendChild(track);
         sidebarWidget.appendChild(sub);
 
-        if (otherStats.total > 0) {
-          const other = document.createElement("div");
-          other.className = "rustbook-sidebar-progress-other";
-          other.textContent = `${partLabel(!inCargo)}: ${otherStats.percent}% (${otherStats.completed}/${otherStats.total})`;
-          sidebarWidget.appendChild(other);
+        for (const part of PARTS) {
+          if (part.id === currentPartId) continue;
+          const otherStats = statsByPart[part.id];
+          if (otherStats.total > 0) {
+            const other = document.createElement("div");
+            other.className = "rustbook-sidebar-progress-other";
+            other.textContent = `${part.label}: ${otherStats.percent}% (${otherStats.completed}/${otherStats.total})`;
+            sidebarWidget.appendChild(other);
+          }
         }
 
         if (lp && lp.page) {
@@ -451,10 +471,9 @@
         header.innerHTML = `<span class="rustbook-popover-title">Progresso de Leitura</span>`;
         popover.appendChild(header);
 
-        const parts = [
-          { label: "Livro Rust", stats: bookStats, active: !inCargo },
-          ...(cargoStats.total > 0 ? [{ label: "Livro do Cargo", stats: cargoStats, active: inCargo }] : []),
-        ];
+        const parts = PARTS
+          .map((p) => ({ label: p.label, stats: statsByPart[p.id], active: p.id === currentPartId }))
+          .filter((p) => p.stats.total > 0);
 
         for (const part of parts) {
           const partBox = document.createElement("div");
@@ -589,10 +608,9 @@
 
       const main = document.querySelector("#mdbook-content main");
       if (main && !bannerDismissed) {
-        const lpInCargo = isCargoPage(lp.page);
-        const lpStats = lpInCargo
-          ? computeTotalStats(cargoChapters, state.chapters)
-          : computeTotalStats(bookChapters, state.chapters);
+        const lpPartId = getPartId(lp.page);
+        const lpPartMeta = getPartMeta(lpPartId);
+        const lpStats = computeTotalStats(chaptersByPart[lpPartId], state.chapters);
         const banner = document.createElement("div");
         banner.id = "rustbook-resume-banner";
 
@@ -600,7 +618,7 @@
         info.className = "rustbook-banner-info";
         const label = document.createElement("div");
         label.className = "rustbook-banner-label";
-        label.textContent = `Continuar leitura • ${lpStats.percent}% do ${partLabel(lpInCargo)}`;
+        label.textContent = `Continuar leitura • ${lpStats.percent}% ${lpPartMeta.ofLabel}`;
         const title = document.createElement("div");
         title.className = "rustbook-banner-title";
         title.textContent = lp.title || lp.page;

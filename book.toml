@@ -34,6 +34,7 @@ use-boolean-and = true
 "ch20-01-single-threaded.html" = "ch21-01-single-threaded.html"
 "ch20-02-multithreaded.html" = "ch21-02-multithreaded.html"
 "ch20-03-graceful-shutdown-and-cleanup.html" = "ch21-03-graceful-shutdown-and-cleanup.html"
+"appendix-09-std-guide.html" = "std/index.html"
 
 # Do not sync this preprocessor; it is for the HTML renderer only.
 [preprocessor.trpl-note]

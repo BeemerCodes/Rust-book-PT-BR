@@ -267,4 +267,4 @@ suportar o uso na Listagem 18-9, portanto é um *trade-off* a se considerar.
 
 [performance-of-code-using-generics]: ch10-01-syntax.html#performance-of-code-using-generics
 [dynamically-sized]: ch20-03-advanced-types.html#dynamically-sized-types-and-the-sized-trait
-[dyn-compatibility]: https://doc.rust-lang.org/reference/items/traits.html#dyn-compatibility
+[dyn-compatibility]: std/language-reference.html#compatibilidade-com-dyn

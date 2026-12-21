@@ -761,5 +761,5 @@ durante toda a chamada a `job()`, o que significa que outras instâncias de
 [type-aliases]: ch20-03-advanced-types.html#type-synonyms-and-type-aliases
 [integer-types]: ch03-02-data-types.html#integer-types
 [moving-out-of-closures]: ch13-01-closures.html#moving-captured-values-out-of-closures
-[builder]: appendix-09-std-guide.html#thread-builder
-[builder-spawn]: appendix-09-std-guide.html#thread-builder
+[builder]: std/thread-and-sync.html#configurando-threads-com-builder
+[builder-spawn]: std/thread-and-sync.html#configurando-threads-com-builder

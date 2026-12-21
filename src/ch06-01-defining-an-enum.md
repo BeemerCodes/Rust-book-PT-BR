@@ -330,6 +330,6 @@ exatamente isso quando usada com enums: ela executará códigos diferentes
 dependendo de qual variante do enum possui, e esse código pode usar os dados
 dentro do valor correspondente.
 
-[IpAddr]: https://doc.rust-lang.org/std/net/enum.IpAddr.html
-[option]: appendix-09-std-guide.html#option
-[docs]: appendix-09-std-guide.html#option
+[IpAddr]: std/time-and-net.html#enderecos-ip-e-sockets
+[option]: std/option.html
+[docs]: std/option.html#metodos-essenciais-de-option

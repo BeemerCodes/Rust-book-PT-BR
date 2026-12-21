@@ -621,15 +621,15 @@ Neste ponto, você construiu com sucesso o jogo de adivinhação. Parabéns!
 
 Este projeto foi uma forma prática de apresentar a você muitos novos conceitos do Rust: `let`, `match`, funções, o uso de *crates* externos e muito mais. Nos próximos capítulos, você aprenderá sobre esses conceitos com mais detalhes. O Capítulo 3 cobre conceitos que a maioria das linguagens de programação tem, como variáveis, tipos de dados e funções, e mostra como usá-los no Rust. O Capítulo 4 explora *ownership*, um recurso que torna o Rust diferente das outras linguagens. O Capítulo 5 discute *structs* e sintaxe de métodos, e o Capítulo 6 explica como os *enums* funcionam.
 
-[prelude]: appendix-09-std-guide.html#prelude
+[prelude]: std/prelude.html
 [variables-and-mutability]: ch03-01-variables-and-mutability.html#variables-and-mutability
 [comments]: ch03-04-comments.html
-[string]: appendix-09-std-guide.html#string
-[iostdin]: appendix-09-std-guide.html#io-stdin
-[read_line]: appendix-09-std-guide.html#io-stdin
-[result]: appendix-09-std-guide.html#result
+[string]: std/strings.html#o-tipo-string
+[iostdin]: std/io.html#entrada-e-saida-padrao
+[read_line]: std/io.html#lendo-linhas-com-read_line
+[result]: std/result-and-error.html
 [enums]: ch06-00-enums.html
-[expect]: appendix-09-std-guide.html#result
+[expect]: std/result-and-error.html#expect-e-unwrap
 [recover]: ch09-02-recoverable-errors-with-result.html
 [randcrate]: https://crates.io/crates/rand
 [semver]: http://semver.org
@@ -638,5 +638,5 @@ Este projeto foi uma forma prática de apresentar a você muitos novos conceitos
 [doccratesio]: cargo/reference/publishing.html
 [match]: ch06-02-match.html
 [shadowing]: ch03-01-variables-and-mutability.html#shadowing
-[parse]: appendix-09-std-guide.html#parse
+[parse]: std/strings.html#convertendo-texto-com-parse-e-fromstr
 [integers]: ch03-02-data-types.html#integer-types

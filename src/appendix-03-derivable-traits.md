@@ -16,7 +16,7 @@ padrão que você pode usar com `derive`. Cada seção aborda:
 - Exemplos de operações que exigem o *trait*
 
 Se você quiser um comportamento diferente do fornecido pelo atributo `derive`,
-consulte a [documentação da biblioteca padrão](appendix-09-std-guide.html)<!-- ignore -->
+consulte a [documentação da biblioteca padrão](std/index.html)<!-- ignore -->
 para cada *trait* para obter detalhes sobre como implementá-los manualmente.
 
 Os *traits* listados aqui são os únicos definidos pela biblioteca padrão que

@@ -311,4 +311,4 @@ Agora que discutimos os detalhes de chamar `panic!` ou retornar `Result`, vamos 
 
 [handle_failure]: ch02-00-guessing-game-tutorial.html#handling-potential-failure-with-result
 [trait-objects]: ch18-02-trait-objects.html#using-trait-objects-to-abstract-over-shared-behavior
-[termination]: appendix-09-std-guide.html#termination
+[termination]: std/env-and-process.html#exitcode-e-o-trait-termination

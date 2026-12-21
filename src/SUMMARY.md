@@ -135,7 +135,6 @@
   - [F - Traduções do Livro](appendix-06-translation.md)
   - [G - Como o Rust é Feito e o "Rust Nightly"](appendix-07-nightly-rust.md)
   - [H - Guia Complementar: Conversões e Utilitários da `std`](appendix-08-rustlings-guide.md)
-  - [I - Guia Rápido da Biblioteca Padrão (`std`)](appendix-09-std-guide.md)
 
 ---
 
@@ -243,3 +242,31 @@
 - [Perguntas Frequentes (FAQ)](cargo/faq.md)
 - [Apêndice do Cargo: Glossário](cargo/appendix/glossary.md)
 - [Apêndice do Cargo: Autenticação Git](cargo/appendix/git-authentication.md)
+
+---
+
+# Biblioteca Padrão (std)
+
+- [Visão Geral da Biblioteca Padrão (`std`)](std/index.md)
+- [O *Prelude* do Rust (`std::prelude`)](std/prelude.md)
+- [Tipos Primitivos e Seus Métodos](std/primitives.md)
+- [Macros Padrão](std/macros.md)
+- [Atributos Essenciais (`#[...]`)](std/attributes.md)
+- [Valores Opcionais (`Option<T>`)](std/option.md)
+- [Erros Recuperáveis (`Result`, `Error` e `panic`)](std/result-and-error.md)
+- [Texto e Strings (`String` e `&str`)](std/strings.md)
+  - [Formatação de Texto (`std::fmt`)](std/fmt.md)
+- [Coleções e Estruturas de Dados (`std::collections`)](std/collections.md)
+  - [Vetores Dinâmicos (`Vec<T>`)](std/vec.md)
+  - [Iteradores (`std::iter`)](std/iter.md)
+- [Traits Fundamentais e Conversões](std/traits-and-conversions.md)
+- [Memória, *Smart Pointers* e Mutabilidade Interior](std/memory-and-smart-pointers.md)
+- [Entrada e Saída (`std::io`)](std/io.md)
+  - [Arquivos, Diretórios e Caminhos (`std::fs` e `std::path`)](std/fs-and-path.md)
+  - [Ambiente e Processos (`std::env` e `std::process`)](std/env-and-process.md)
+- [Tempo e Rede (`std::time` e `std::net`)](std/time-and-net.md)
+- [Threads, Sincronização e Atômicos (`std::thread` e `std::sync`)](std/thread-and-sync.md)
+  - [Base Assíncrona na `std` (`Future`, `Pin` e `task`)](std/future-and-async.md)
+- [Referência Complementar da Linguagem](std/language-reference.md)
+  - [Guia Prático de `macro_rules!`](std/macros-by-example.md)
+  - [`std` vs. `crates.io` e Como Ler a Documentação Oficial](std/ecosystem-and-docs.md)
