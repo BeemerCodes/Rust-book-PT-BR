@@ -24,4 +24,4 @@ consulte [a documentação][collections].
 Veremos como criar e atualizar vetores, strings e hash maps, bem como
 o que torna cada um deles especial.
 
-[collections]: https://doc.rust-lang.org/std/collections/index.html
+[collections]: appendix-09-std-guide.html#collections

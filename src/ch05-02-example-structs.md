@@ -248,7 +248,7 @@ definido no nosso tipo `Rectangle`.
 
 [the-tuple-type]: ch03-02-data-types.html#the-tuple-type
 [app-c]: appendix-03-derivable-traits.md
-[println]: https://doc.rust-lang.org/std/macro.println.html
-[dbg]: https://doc.rust-lang.org/std/macro.dbg.html
+[println]: appendix-09-std-guide.html#println-e-dbg
+[dbg]: appendix-09-std-guide.html#println-e-dbg
 [err]: ch12-06-writing-to-stderr-instead-of-stdout.html
 [attributes]: https://doc.rust-lang.org/reference/attributes.html

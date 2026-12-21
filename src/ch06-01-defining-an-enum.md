@@ -331,5 +331,5 @@ dependendo de qual variante do enum possui, e esse código pode usar os dados
 dentro do valor correspondente.
 
 [IpAddr]: https://doc.rust-lang.org/std/net/enum.IpAddr.html
-[option]: https://doc.rust-lang.org/std/option/enum.Option.html
-[docs]: https://doc.rust-lang.org/std/option/enum.Option.html
+[option]: appendix-09-std-guide.html#option
+[docs]: appendix-09-std-guide.html#option

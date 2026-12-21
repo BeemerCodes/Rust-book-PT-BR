@@ -135,6 +135,7 @@
   - [F - Traduções do Livro](appendix-06-translation.md)
   - [G - Como o Rust é Feito e o "Rust Nightly"](appendix-07-nightly-rust.md)
   - [H - Guia Complementar: Conversões e Utilitários da `std`](appendix-08-rustlings-guide.md)
+  - [I - Guia Rápido da Biblioteca Padrão (`std`)](appendix-09-std-guide.md)
 
 ---
 
